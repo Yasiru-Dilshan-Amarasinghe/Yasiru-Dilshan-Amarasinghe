@@ -23,7 +23,7 @@ mechanical design.
 ## 🛠️ Skills and Technologies
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=c,cpp,python,matlab,arduino,opencv,html,css,js,git,github,vscode&perline=12" />
+  <img src="https://skillicons.dev/icons?i=c,cpp,python,matlab,arduino,raspberrypi,opencv,html,css,js,git,github,vscode&perline=13" />
 </p>
 
 ### Electronics & Embedded Systems
