@@ -71,7 +71,7 @@ facial landmark detection and LabVIEW integration.
 ## 🌐 Connect With Me
 
 [![GitHub](https://skillicons.dev/icons?i=github)](https://github.com/Yasiru-Dilshan-Amarasinghe)
-[![LinkedIn](https://skillicons.dev/icons?i=linkedin)]([https://www.linkedin.com/in//](https://www.linkedin.com/in/yasiru-dilshan-amarasinghe/))
+[![LinkedIn](https://skillicons.dev/icons?i=linkedin)]([(https://www.linkedin.com/in/yasiru-dilshan-amarasinghe/)])
 
 ---
 
